@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Thirsty Years — prohibition drinks and the economies that made them</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Special+Elite&display=swap');
+
+body{margin:0;background:#e3d7bd}
+.paper{
+  --ink:#191610; --paper:#efe5d0; --paper2:#e7dac0; --paper3:#f7f0df;
+  --ox:#7c2020; --brass:#9a7b34; --green:#1e3a2f; --faint:#6b6152;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Spectral',Georgia,serif;
+  font-size:17px; line-height:1.65;
+  padding-bottom:70px;
+  max-width:760px;
+  margin:0 auto;
+  box-shadow:0 0 0 1px rgba(0,0,0,.08);
+  background-image:
+    radial-gradient(rgba(25,22,16,.05) 1px, transparent 1px),
+    radial-gradient(rgba(25,22,16,.035) 1px, transparent 1px);
+  background-size:5px 5px, 11px 11px;
+  background-position:0 0, 3px 4px;
+  overflow-wrap:break-word;
+}
+.paper *{box-sizing:border-box}
+.wrap{padding:0 34px}
+@media(max-width:560px){.wrap{padding:0 18px}.paper{font-size:16px}}
+
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 34px;border-bottom:1px solid rgba(25,22,16,.18);background:var(--paper2);font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.dl{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--ox);color:#f3e8d4;border:0;padding:7px 13px;cursor:pointer;border-radius:1px}
+.dl:hover{background:#5e1616}
+
+.masthead{padding:26px 34px 0;text-align:center}
+.rule-thin{border:0;border-top:1px solid var(--ink);margin:0}
+.rule-thick{border:0;border-top:4px double var(--ink);margin:0}
+.eyebrow{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--ox);padding:9px 0}
+.masthead h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:900;font-size:clamp(38px,10vw,66px);line-height:.92;letter-spacing:-.015em;margin:6px 0 4px;text-transform:uppercase}
+.masthead .sub{font-family:'Bodoni Moda',serif;font-style:italic;font-size:19px;line-height:1.35;max-width:30em;margin:12px auto 14px;color:#33291d}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:'Special Elite',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);padding:8px 0;border-top:1px solid var(--ink);border-bottom:4px double var(--ink)}
+
+.standfirst{font-family:'Bodoni Moda',serif;font-size:21px;line-height:1.5;padding:26px 34px 6px;color:#2a2318}
+.standfirst em{color:var(--ox)}
+
+p{margin:0 0 17px;text-align:justify;hyphens:auto}
+.lede::first-letter{font-family:'Bodoni Moda',serif;font-weight:900;float:left;font-size:72px;line-height:.78;padding:6px 9px 0 0;color:var(--ox)}
+
+h2{font-family:'Bodoni Moda',Georgia,serif;font-weight:900;font-size:clamp(25px,6vw,34px);line-height:1.06;letter-spacing:-.01em;margin:8px 0 14px}
+h3{font-family:'Bodoni Moda',serif;font-weight:700;font-size:20px;line-height:1.2;margin:26px 0 8px}
+h4{font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin:22px 0 6px;color:var(--ox)}
+
+.kicker{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--ox);display:flex;align-items:center;gap:9px;margin-top:6px}
+.kicker::after{content:"";flex:1;height:1px;background:rgba(25,22,16,.3)}
+.chapter{padding:40px 34px 0;border-top:4px double var(--ink);margin-top:40px}
+.chapter:first-of-type{border-top:0}
+.chapno{font-family:'Bodoni Moda',serif;font-size:13px;letter-spacing:.2em;color:var(--brass);font-weight:700}
+
+.side{background:var(--paper2);border-left:4px solid var(--ox);padding:16px 18px;margin:22px 0;font-size:15px;line-height:1.55}
+.side h4{margin-top:0}
+.side p{text-align:left}
+.side p:last-child{margin-bottom:0}
+
+.pull{font-family:'Bodoni Moda',serif;font-style:italic;font-size:23px;line-height:1.4;text-align:center;color:var(--ox);padding:22px 8px;margin:26px 0;border-top:1px solid rgba(25,22,16,.25);border-bottom:1px solid rgba(25,22,16,.25)}
+.pull cite{display:block;font-family:'Special Elite',monospace;font-style:normal;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-top:10px}
+
+.recipe{background:var(--paper3);border:1px solid rgba(25,22,16,.35);padding:0 0 15px;margin:24px 0;position:relative}
+.recipe-head{background:var(--green);color:#f0e6d1;padding:11px 16px 12px}
+.recipe-head h3{color:#f6eedb;margin:0;font-size:19px}
+.recipe-head .src{font-family:'Special Elite',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c3b48f;display:block;margin-top:4px}
+.recipe-body{padding:13px 16px 0}
+.recipe ul{list-style:none;margin:0 0 10px;padding:0;font-size:15px;font-family:'Special Elite',monospace;line-height:1.85}
+.recipe ul li{border-bottom:1px dotted rgba(25,22,16,.3);display:flex;justify-content:space-between;gap:12px}
+.recipe ul li span:last-child{color:var(--ox);white-space:nowrap}
+.recipe .method{font-size:15px;line-height:1.55}
+.recipe .why{background:#e9dcbe;border-top:1px solid rgba(25,22,16,.2);margin:0 16px;padding:10px 12px;font-size:14px;font-style:italic;line-height:1.5}
+.recipe .why b{font-style:normal;font-family:'Special Elite',monospace;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;display:block;margin-bottom:4px;color:var(--ox)}
+
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:20px 0}
+th{font-family:'Special Elite',monospace;font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;text-align:left;padding:8px 6px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:7px 6px;border-bottom:1px solid rgba(25,22,16,.2);vertical-align:top}
+td.num{font-family:'Special Elite',monospace;text-align:right;white-space:nowrap}
+tr.hi td{background:rgba(124,32,32,.07)}
+caption{caption-side:bottom;font-size:12.5px;font-style:italic;color:var(--faint);text-align:left;padding-top:8px}
+
+.toc{background:var(--paper2);padding:20px 22px;margin:26px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.toc h4{margin:0 0 10px;color:var(--ink)}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:26px;font-size:14px}
+@media(max-width:520px){.toc ol{columns:1}}
+.toc li{padding:3px 0;break-inside:avoid;border-bottom:1px dotted rgba(25,22,16,.22)}
+.toc a{color:var(--ink);text-decoration:none;display:flex;gap:8px}
+.toc a:hover{color:var(--ox)}
+.toc .n{font-family:'Special Elite',monospace;color:var(--brass);font-size:11px}
+
+.chain{display:flex;flex-direction:column;gap:0;margin:22px 0;font-size:14px}
+.link{display:grid;grid-template-columns:26px 1fr auto;gap:12px;padding:10px 12px;border:1px solid rgba(25,22,16,.3);background:var(--paper3);align-items:center}
+.link .n{font-family:'Bodoni Moda',serif;font-weight:900;color:var(--brass);font-size:15px}
+.link .risk{font-family:'Special Elite',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ox);text-align:right}
+.link b{font-weight:600;display:block}
+.link em{font-style:italic;color:#4b4133;font-size:13px}
+.arrow{text-align:center;font-size:11px;color:var(--brass);line-height:.4;padding:2px 0}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+.card{border:1px solid rgba(25,22,16,.35);padding:13px 14px;background:var(--paper3);font-size:14px;line-height:1.5}
+.card b{display:block;font-family:'Bodoni Moda',serif;font-size:16px;margin-bottom:3px}
+.card span{font-family:'Special Elite',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ox);display:block;margin-bottom:6px}
+
+.timeline{border-left:2px solid var(--ink);margin:24px 0 24px 8px;padding-left:20px;font-size:14.5px}
+.tl{position:relative;padding-bottom:15px}
+.tl::before{content:"";position:absolute;left:-26px;top:7px;width:9px;height:9px;background:var(--ox);border-radius:50%}
+.tl b{font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.12em;color:var(--ox);display:block}
+.tl span{font-size:14px;line-height:1.45;color:#3a3126}
+
+.peep{background:var(--green);color:#eee4cd;padding:22px;margin:24px 0;text-align:center;cursor:pointer;user-select:none}
+.peep .hole{width:52px;height:52px;border-radius:50%;background:#0b1712;border:3px solid var(--brass);margin:0 auto 12px;box-shadow:inset 0 0 0 4px #16281f}
+.peep .label{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#cdbd97}
+.peep .msg{display:none;text-align:left;font-size:15.5px;line-height:1.55;color:#f0e6d1;margin-top:14px;border-top:1px solid rgba(255,255,255,.2);padding-top:14px}
+.peep.open .msg{display:block}
+.peep.open .label{display:none}
+.peep .msg b{color:#e3c07a}
+
+.gloss{columns:2;column-gap:26px;font-size:14.5px;margin:18px 0}
+@media(max-width:560px){.gloss{columns:1}}
+.gloss div{break-inside:avoid;margin-bottom:11px;line-height:1.45}
+.gloss b{font-family:'Special Elite',monospace;font-size:12px;letter-spacing:.04em;color:var(--ox);display:block}
+
+.sources{font-size:13.5px;line-height:1.5;color:#3d3428}
+.sources li{margin-bottom:7px}
+.sources a{color:var(--ox);text-decoration:none;border-bottom:1px solid rgba(124,32,32,.35);word-break:break-word}
+
+.foot{margin-top:44px;border-top:4px double var(--ink);padding:18px 34px 0;font-family:'Special Elite',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+a{color:var(--ox)}
+.small{font-size:13px;color:var(--faint);font-style:italic}
+hr.orn{border:0;text-align:center;margin:26px 0;color:var(--brass);font-size:15px}
+hr.orn::before{content:"❦"}
+
+@media print{
+  body{background:#fff}
+  .toolbar{display:none}
+  .paper{box-shadow:none;background:#fff;max-width:none}
+  .chapter{break-inside:avoid-page}
+  .recipe,.side,.peep{break-inside:avoid}
+  .peep .msg{display:block!important}
+  .peep .label{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="paper">
+
+<div class="toolbar">
+  <span>A field guide to the wet underground · 1920–1933</span>
+  <button class="dl" id="dl">Save this page</button>
+</div>
+
+<header class="masthead">
+  <div class="rule-thick"></div>
+  <div class="eyebrow">Vol. I &nbsp;·&nbsp; No. 1 &nbsp;·&nbsp; The Wet Underground</div>
+  <div class="rule-thin"></div>
+  <h1>The Thirsty<br>Years</h1>
+  <p class="sub">How thirteen years of a law nobody could keep produced the drinks, the routes, and the two separate economies that fed each other through the driest decade in American life.</p>
+  <div class="dateline">
+    <span>Washington, D.C.</span>
+    <span>Effective January 17, 1920</span>
+    <span>Price 5¢</span>
+  </div>
+</header>
+
+<p class="standfirst">Prohibition did not stop drinking. It rearranged it — pushing the supply into cellars, creek bottoms, ferry slips and freight yards, and the demand into rooms behind unmarked doors. What it produced was not a dry country but a <em>black market with a dress code</em>, and a cocktail list built almost entirely to disguise what was in the glass.</p>
+
+<div class="wrap">
+
+<p class="lede">Start with a cellar on the Lower East Side, February 1921. The tub is full of a liquid that has been sitting in the open air for three days. It smells like bread dough and nail polish. A man in shirtsleeves siphons it into a milk can and sets the can on a coal stove, and copper tubing runs from the lid to a bucket of ice. This is a still. The product is not gin, exactly, but it will be sold as gin by Saturday night, in a room where you have to knock three times.</p>
+
+<p>Six blocks away, a woman with a fox stole steps out of a cab on West 49th and hands a doorman a folded bill. She is not carrying a flask, because she does not have to. Her name is on a card in a pharmacy drawer uptown, signed by a physician, and it entitles her to a pint of bonded rye every ten days — a pint she picks up in a paper bag, in daylight, from a man in a white coat who wishes her a good afternoon.</p>
+
+<p>Both of those women are drinking the same evening. They are almost never in the same room. And each of them is the reason the other's glass is full.</p>
+
+<p>That is the shape of the thing. Prohibition created a market with two tiers — one legal-ish, papered, respectable and expensive; one illegal, wet, cheap and lethal — and the tiers were held apart by class. The wealthy drank imports off Rum Row and medicine from the druggist. The working class drank sugar shine, cooked industrial alcohol and near beer spiked with a needle. The rich paid for the fiction; the poor paid with their livers. And the whole apparatus ran because a bootlegger with a boat needed a buyer with a bankroll, and a buyer with a bankroll needed a man with a still who would work for cash and no questions.</p>
+
+<p>This page is a tour of that machine, drink by drink. Not the famous cocktails as museum pieces, but the drinks as they functioned: as chemistry, as camouflage, as cover story, as freight. Because nearly every glass in the 1920s was doing two jobs at once — getting you drunk, and getting somebody off the hook.</p>
+
+<div class="pull">“The cocktail came into its own in this country because it was the only way to make bad liquor taste like anything at all.”<cite>— the going explanation, repeated in every wet memoir of the decade</cite></div>
+
+<div class="toc">
+  <h4>Contents</h4>
+  <ol>
+    <li><a href="#ch1"><span class="n">I.</span> The arithmetic of a bad law</a></li>
+    <li><a href="#ch2"><span class="n">II.</span> The loophole of the sick</a></li>
+    <li><a href="#ch3"><span class="n">III.</span> The loophole of the faithful</a></li>
+    <li><a href="#ch4"><span class="n">IV.</span> The loophole of the oven</a></li>
+    <li><a href="#ch5"><span class="n">V.</span> The loophole of the fruit</a></li>
+    <li><a href="#ch6"><span class="n">VI.</span> Near beer and the needle</a></li>
+    <li><a href="#ch7"><span class="n">VII.</span> The alky cooker</a></li>
+    <li><a href="#ch8"><span class="n">VIII.</span> The still in the hollow</a></li>
+    <li><a href="#ch9"><span class="n">IX.</span> Rum Row</a></li>
+    <li><a href="#ch10"><span class="n">X.</span> The river</a></li>
+    <li><a href="#ch11"><span class="n">XI.</span> Moving the goods</a></li>
+    <li><a href="#ch12"><span class="n">XII.</span> The room behind the door</a></li>
+    <li><a href="#ch13"><span class="n">XIII.</span> The shaker as a weapon</a></li>
+    <li><a href="#ch14"><span class="n">XIV.</span> The escape routes</a></li>
+    <li><a href="#ch15"><span class="n">XV.</span> The bill</a></li>
+    <li><a href="#ch16"><span class="n">XVI.</span> What was left</a></li>
+  </ol>
+</div>
+
+<section class="chapter" id="ch1">
+  <div class="chapno">CHAPTER I</div>
+  <div class="kicker">The economics</div>
+  <h2>The arithmetic of a bad law</h2>
+
+  <p>Prohibition was passed as a moral measure and operated as a price shock. Before January 1920, a workingman could buy a shot of rye for a dime and a schooner of beer for a nickel, and the saloon threw in a free lunch to keep him there. After January 1920, the same shot cost fifty to seventy-five cents and the free lunch was gone. A quart of decent gin went for four to five dollars in a speakeasy. A case of Scotch — if you knew the right dock — ran a hundred dollars and up. Champagne, when you could get it, cost more than a week of a machinist's wages.</p>
+
+  <p>Those numbers are the whole story of who drank what. Multiply by roughly eighteen to get a modern equivalent and the class line becomes a wall: the seventy-five-cent shot is a nine-dollar shot, the five-dollar bottle of gin is ninety dollars, the hundred-dollar case of Scotch is a mortgage payment. The man who could not afford the legal fiction of a doctor's prescription drank whatever came out of a drum. The man who could afford it drank the real thing and complained about the ice.</p>
+
+  <p>This was understood at the time. Prohibition's own commissioner estimated that the average drinking American spent seventeen dollars a year on alcohol in 1919. By 1930, with supply throttled, that figure had doubled to thirty-five — with no inflation to explain it. Consumption fell, by most estimates, to something like a third of pre-war levels and then crept back to maybe sixty percent. The country was drinking less, and paying more, and the difference went to men with boats and men with stills.</p>
+
+  <p>The illegal trade averaged around three billion dollars a year in untaxed income. That is the number that eventually killed Prohibition: by 1933, with the Depression on, alcohol had been supplying about fourteen percent of all federal, state and local tax revenue before the law, and the government wanted it back.</p>
+
+  <div class="side">
+    <h4>The two markets</h4>
+    <p><b>Above the line:</b> prescriptions, sacramental wine, private clubs, imported Champagne, hotel bars, the penthouse, the ocean liner three miles out. Papered, taxed nowhere, priced high, and mostly safe to drink.</p>
+    <p><b>Below the line:</b> needle beer, sugar shine, cut alcohol, bathtub gin, grape bricks in a crock under the sink. Unpapered, dirt cheap, sold by the dipper, and occasionally fatal.</p>
+    <p>The two markets touched in exactly one place: the speakeasy that bought cheap and charged rich.</p>
+  </div>
+
+  <h3>The chain, and who carried the risk</h3>
+  <p>Every bottle that reached a table in 1925 passed through six or seven pairs of hands, and the risk ran downhill while the price ran uphill. The man at the still took the arrest. The man at the door took the raid. The man at the table took the hangover, or the blindness.</p>
+
+  <div class="chain">
+    <div class="link"><span class="n">1</span><span><b>The mash and the still</b><em>Corn, sugar, water, yeast. A creek bank or a tenement cellar.</em></span><span class="risk">Arrest<br>seizure</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">2</span><span><b>The cooker and the cutter</b><em>Redistilling denatured alcohol; watering, coloring, sweetening.</em></span><span class="risk">Arrest<br>poisoning</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">3</span><span><b>The runner</b><em>Boat, car, hearse, golf bag. Moves it across a line.</em></span><span class="risk">Arrest<br>hijack</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">4</span><span><b>The distributor</b><em>A garage, a warehouse, a back room, a barber shop.</em></span><span class="risk">Arrest<br>shooting</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">5</span><span><b>The house</b><em>Speakeasy, club, roadhouse, beer flat. Buys at wholesale, sells by the ounce.</em></span><span class="risk">Raid<br>payoff</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">6</span><span><b>The bartender</b><em>Dilutes, disguises, pours, and takes the blame.</em></span><span class="risk">Arrest<br>short count</span></div>
+    <div class="arrow">▼</div>
+    <div class="link"><span class="n">7</span><span><b>You</b><em>Two dollars' cover, a hat checked at the door, a glass you did not watch being filled.</em></span><span class="risk">Nothing<br>much</span></div>
+  </div>
+
+  <p>Note where the money is. The still sold a gallon of shine for two to four dollars and the city drank it at eight to twelve. The house bought a bottle of gin for a dollar and a half and sold eleven drinks out of it for six dollars. The customer paid for the door, the doorman, the cop on the beat, the ward committeeman and the federal agent, in that order, and never saw an itemized bill.</p>
+
+  <p>That is the economy the user of this page was drinking inside, whether or not she knew it. Almost nobody did. The point of the speakeasy was that the machinery stayed in the basement.</p>
+</section>
+
+<section class="chapter" id="ch2">
+  <div class="chapno">CHAPTER II</div>
+  <div class="kicker">Evasion: the medical exemption</div>
+  <h2>The loophole of the sick</h2>
+
+  <p>The Volstead Act banned "intoxicating" liquor — defined, with a straight face, as anything over one half of one percent alcohol — but it left a door open for medicine. A licensed physician could prescribe liquor. A licensed pharmacist could dispense it. And the definition of "medicine" was generous enough to cover a pint of bonded rye.</p>
+
+  <p>The response was immediate and enormous. Within six months of the law taking effect, more than fifteen thousand doctors and fifty-seven thousand pharmacists had taken out the federal licenses required. Physicians wrote something on the order of eleven million whiskey prescriptions a year through the decade. One doctor in New York was reported to have written four hundred and seventy-five in a single day.</p>
+
+  <p>The paperwork was the product. A prescription blank was a state-issued document, numbered, sealed in gold foil, printed with the doctor's name and address, and filled out in duplicate. On it went the patient, the complaint, and the dose: <em>Take one ounce three times daily before meals.</em> The allowance was a pint every ten days at first, later cut back. The pharmacist kept the blanks in a drawer like banknotes because they were banknotes.</p>
+
+  <div class="side">
+    <h4>What was actually written on them</h4>
+    <p>The complaint column is a small comic masterpiece of the decade. Neuralgia. La grippe. Debility. "Nervous stomach." "General rundown condition." Asthma, catarrh, insomnia, neuralgia of the heart. A physician's favorite, repeated in a thousand memoirs: <em>for the good of the patient.</em></p>
+  </div>
+
+  <p>Doctors earned something like forty million dollars on whiskey scripts between 1921 and 1930, most of it in flat fees for the visit that produced the paper. The pharmacies got the markup on the pint. And the chain stores got the traffic. Historians have long speculated — the company neither confirmed nor denied it — that Charles Walgreen's chain grew from twenty stores to more than five hundred during the 1920s largely on the strength of the liquor counter in the back, which brought in a customer who also bought toothpaste.</p>
+
+  <p>The system was so profitable that it rotted. In 1931 federal agents broke a ring in which some four hundred pharmacists and a thousand doctors were selling signed, blank prescription forms to bootleggers, who filled them in themselves and sold the "medicine" at retail. Of the fourteen hundred men involved, twelve doctors and thirteen pharmacists were indicted. They faced a one-time fine of fifty dollars. Fifty dollars was roughly one good night's take.</p>
+
+  <p>For the consumer, the arithmetic was brutal and clarifying. A doctor's visit ran three to five dollars, the pint four to six, the whole errand ten or eleven — a full day's wage for a laborer, for a pint of whiskey. This is why medicinal liquor was a middle-class and upper-class habit. The bricklayer did not go to the doctor for a pint. He went to a man he knew.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>The hot toddy, as medicine</h3>
+      <span class="src">Household formulary, c. 1922 — the pint's most respectable destination</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Bonded rye or medicinal whiskey</span><span>2 oz</span></li>
+        <li><span>Boiling water</span><span>4 oz</span></li>
+        <li><span>Honey or sugar</span><span>1 tsp</span></li>
+        <li><span>Lemon</span><span>1 wedge</span></li>
+        <li><span>Cloves, if the throat is bad</span><span>3</span></li>
+      </ul>
+      <p class="method">Build in a mug. Stir until the honey dissolves. Drink it before the whiskey has a chance to evaporate, which it will.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>The toddy was the respectable face of the whole medical dodge: hot, sweet, taken sitting down, and impossible to call a cocktail. It also stretched a scarce pint across four or five evenings.</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch3">
+  <div class="chapno">CHAPTER III</div>
+  <div class="kicker">Evasion: the sacramental exemption</div>
+  <h2>The loophole of the faithful</h2>
+
+  <p>The other legal door was communion. The Volstead Act permitted the sale of sacramental wine to priests and ministers, and — after lobbying by Jewish organizations — permitted rabbis to certify kosher wine for Sabbath and holiday use in the home. Both were genuine, necessary, ancient needs. Both were also, by 1922, the fastest-growing religious practice in the United States.</p>
+
+  <p>Sacramental wine consumption rose from roughly seventy thousand gallons in 1920 to something near nine hundred thousand within a few years. The country did not acquire twelve times as many communicants. What it acquired was a permit system with a hole in it the size of a bottle.</p>
+
+  <p>The federal government approved a small number of rabbinical bodies to certify wine. Those bodies competed for dues-paying members, which meant that a congregation was worth money, which meant that congregations were invented. Membership rolls were padded. Synagogues were chartered on paper with a minyan of names. Men who had never opened a Talmud obtained rabbinical certificates by correspondence, and then a federal permit, and then a case of sweet California wine delivered to the flat.</p>
+
+  <div class="pull">“A man could become a rabbi for the price of a stamp and a quart of sherry, and half the block did.”<cite>— the standing joke, told in every deli on the Grand Concourse</cite></div>
+
+  <p>The wine itself was not good. It was heavy, sweet, high in alcohol, and made in bulk in California — Concord, Muscatel, Tokay, port-type blends. It was sold in five-gallon kegs and quart bottles. It stained the teeth. And because it was legal, it was also cheap, which meant it was the one form of wine a poor family could count on.</p>
+
+  <p>The class geometry here is different from medicine. Medicine was a purchase; sacramental wine was a membership. The wealthy drank Champagne off a ship. The immigrant tailor drank sacramental port from a keg in the vestry, and paid a dollar a year in dues for the privilege of doing it without looking over his shoulder.</p>
+
+  <div class="side">
+    <h4>The priest's allotment</h4>
+    <p>Catholic and Episcopal parishes drew on a separate allowance for altar wine, and the books were watched closely by pastors who had never before had to count bottles. A parish with a large Easter congregation needed a case, not a cruet. More than one sexton was quietly accused of drinking the reserve.</p>
+  </div>
+
+  <p>The rabbinical permit trade eventually drew federal scrutiny — the approved bodies were investigated, a few were delisted, and the rules tightened around certified congregations with real addresses. It did not stop. By 1928 the sacramental exemption was a fixed piece of the national plumbing, understood by everyone from the Bureau of Prohibition down to the kid who carried the keg.</p>
+</section>
+
+<section class="chapter" id="ch4">
+  <div class="chapno">CHAPTER IV</div>
+  <div class="kicker">Evasion: the baking exemption</div>
+  <h2>The loophole of the oven</h2>
+
+  <p>Malt syrup was a baking product. Prohibition did not touch it. Every grocer in America already stocked it in one-pound tins, next to the molasses, for gingerbread and dark breads. So the brewers, who could no longer sell beer, sold the beer in concentrated form and let the customer finish the job.</p>
+
+  <p>The labels did the work. A tin of Blue Ribbon or Edelweiss or Hopper's malt extract carried brewing instructions on the back — five gallons of water, a pound of sugar, a packet of hops, a cake of yeast, a week in a warm place, bottle it. Some labels went further and printed the whole method for a beer that would clear the half-percent line by a comfortable margin. The tins were sold in hardware stores, grocery stores, and by mail, and the hops came in one-pound packages labeled as a tonic.</p>
+
+  <p>Corn sugar was sold as "cereal." Bottles were sold as bottles. Caps were sold as caps. By 1931 the malt syrup trade was reportedly running at thirty million dollars a year, and the big brewers — Pabst, Schlitz, Anheuser-Busch — were in it up to the neck, which is the only reason several of them existed to be bought back after repeal.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Label homebrew</h3>
+      <span class="src">Printed on the reverse of a malt extract tin, c. 1924</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Malt extract</span><span>1 lb tin</span></li>
+        <li><span>Corn sugar</span><span>1 lb</span></li>
+        <li><span>Hops</span><span>1 oz, boiled 20 min</span></li>
+        <li><span>Water</span><span>5 gal</span></li>
+        <li><span>Yeast</span><span>1 cake, when cool</span></li>
+      </ul>
+      <p class="method">Dissolve the extract and sugar in hot water. Boil the hops in a muslin bag and add. Cool to blood heat, pitch the yeast, cover with a cloth, and leave three to five days until the froth falls. Siphon into bottles, cap, and stand them in the coolest place you have. Ten days and it is beer.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Nothing in the recipe was contraband. A raid on the kitchen found a tin, a bag of sugar and some bottles — all of it legal. Only the crock under the sink was evidence, and a crock could be a crock of anything.</div>
+  </div>
+
+  <p>Home brewing was technically on shaky ground — Section 29 of the Volstead Act expressly allowed home wine and cider, two hundred gallons a year, and pointedly did not allow beer — but nobody enforced it against a kitchen. Homebrew was made in tenements and farmhouses and college rooms and Pullman kitchens. It was cloudy, sweet, low in alcohol, and frequently awful. It was also the cheapest wet evening in America, and it made the working-class flat a production site, which is precisely where the class line ran: the rich bought their beer back from a brewery's near-beer plant, and the poor made it themselves in a crock.</p>
+</section>
+
+<section class="chapter" id="ch5">
+  <div class="chapno">CHAPTER V</div>
+  <div class="kicker">Evasion: the fruit exemption</div>
+  <h2>The loophole of the fruit</h2>
+
+  <p>Section 29 also allowed a household to make two hundred gallons of wine and cider a year from fruit. California's grape growers read that sentence the way a drowning man reads a rope.</p>
+
+  <p>Fresh grapes did not travel — they arrived in New York as raisins or as vinegar. But grape <em>concentrate</em> traveled beautifully. So the growers cooked the grapes down to a thick syrup, pressed it into a brick, and shipped the brick east in a crate with a label on it. Vine-Glo was the most famous brand; the California Grape Growers Exchange marketed it through a subsidiary called Fruit Industries, and it came in red and white and a port-type, in a waxed carton, with instructions.</p>
+
+  <p>The instructions were the joke, and everybody knew they were the joke. They said, in substance: dissolve the brick in a gallon of water. Then — and this is the line that entered American folklore — <em>do not place the jug in a warm cupboard for twenty days, because it will turn into wine.</em></p>
+
+  <div class="side">
+    <h4>The warning label, verbatim in spirit</h4>
+    <p>“After dissolving the brick in a gallon of water, do not place the liquid in a jug away in the cupboard for twenty days, because then it will turn into wine.”</p>
+    <p>In 1930 the company went a step further and tucked a packet of <em>Saccharomyces ellipsoideus</em> — a wine yeast — into every carton, on the theory that the wild yeast on the skins might be dead by the time the brick reached Ohio.</p>
+  </div>
+
+  <p>The results were real. California vineyard acreage rose by something close to seven hundred percent in Prohibition's first five years, and grape juice output quadrupled. A brick cost about thirty cents and made a gallon of wine worth four times that. The brick was a legal object, the crock was a legal object, and the wine in the crock was, by the government's own definition, not liquor.</p>
+
+  <p>This was the middle-class loophole par excellence. It required a cool cupboard, a crock, patience, and a wife with a head for quantities — and it produced a sweet, rough, headachy red that was drunk at dinner by people who would have been embarrassed to serve it in 1910. The brick trade also taught a generation of Americans the rudiments of fermentation, which is a large part of why the home winemaking boom of the 1960s found an audience already primed.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Brick wine</h3>
+      <span class="src">Vine-Glo carton directions, c. 1930</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Grape brick</span><span>1</span></li>
+        <li><span>Water</span><span>1 gal</span></li>
+        <li><span>Yeast packet</span><span>1</span></li>
+        <li><span>Stone crock, cloth cover</span><span>—</span></li>
+      </ul>
+      <p class="method">Dissolve the brick in the water in the crock. Add the yeast. Cover with a cloth and set it somewhere cool and dark. Sixty days. Siphon off the clear wine into bottles, leaving the sediment, and cork.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>No license, no permit, no label to read at the door. The only tell was the smell of a working ferment in the pantry, and a ferment smells like bread — which is exactly what a house was supposed to smell like.</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch6">
+  <div class="chapno">CHAPTER VI</div>
+  <div class="kicker">Evasion: the half-percent line</div>
+  <h2>Near beer and the needle</h2>
+
+  <p>The brewers had the worst of it. A distillery could shut down and reopen; a brewery is a cathedral of copper and brick, and there were hundreds of them, and after January 1920 they were making a product that legally was not beer.</p>
+
+  <p>The trade name was "near beer," and the polite name was "cereal beverage." It was real beer taken apart — brewed strong and then vacuum-distilled down to under half a percent, or brewed thin from the start and never allowed to finish. It poured like beer, foamed like beer, and tasted like the memory of beer: malty, watery, faintly sweet, with a finish of wet paper. Anheuser-Busch spent a fortune on a national brand called Bevo and could not give it away.</p>
+
+  <p>So the trade did what trades do. It put the alcohol back.</p>
+
+  <p>The method was called needle beer, and it was exactly as crude as it sounds. A keg of near beer was tapped, and a shot of neutral alcohol was driven into it through a long hypodermic needle pushed through the bung. The carbonation held the alcohol in suspension. Or the bartender kept the needle behind the bar and shot an ounce into the glass after the pour, under the foam, where you could not see it go in.</p>
+
+  <div class="pull">“Two glasses of needle beer and you knew the man behind the bar was a chemist.”<cite>— a Milwaukee drinker's recollection, 1926</cite></div>
+
+  <p>Near beer was the cheapest way to drink in a public room, which made it the workingman's order, and it was also the safest thing on the menu — the alcohol in it was usually clean, because the house bought it from a chemical jobber by the drum rather than from a man in an alley. The malt covered the raw taste. The foam covered the pour. A glass cost fifteen or twenty cents and hit like a bottle of the good stuff.</p>
+
+  <p>The brewers, meanwhile, ran their real plants at night. A brewery with a near-beer license and a cellar full of malt had everything it needed to make actual beer and move it out the back, and most of them did. When the Cullen-Harrison Act legalized 3.2 percent beer on April 7, 1933, breweries across the country reopened in a single week — because they had never really stopped. Trucks were on the road before dawn. In Milwaukee and St. Louis the beer came out of the same gates it had always come out of, and nobody had to explain where the equipment had been.</p>
+
+  <div class="side">
+    <h4>The 3.2 percent compromise</h4>
+    <p>Three-point-two beer was the deal that ended the argument in practice: strong enough to be beer, weak enough that a dry senator could call it non-intoxicating. It went on sale in nineteen states on April 7, 1933, and the lines outside the breweries ran around the block. The Twenty-first Amendment followed in December.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch7">
+  <div class="chapno">CHAPTER VII</div>
+  <div class="kicker">Evasion: industrial alcohol</div>
+  <h2>The alky cooker</h2>
+
+  <p>The cheapest alcohol in America in 1920 was not made for drinking. It was made for dissolving shellac, thinning lacquer, and cleaning brushes — hundreds of millions of gallons of it a year, industrial ethyl, ninety-five percent pure, sold by the drum to paint jobbers and chemical houses. Denatured, so you could not drink it. Diverted by the barrel, so you could.</p>
+
+  <p>And you could, mostly, if you cooked it.</p>
+
+  <p>"Cooking" meant redistilling. The bootlegger cut the industrial alcohol with water, poured it into a pot still — a milk can with a copper coil brazed into the lid, a pressure cooker, a wash boiler — and brought it up slowly over a coal fire. The idea was to drive off the poisons the government had put in and leave the ethanol behind. The first ounces off the coil, the foreshots, went into the sink, because they carried the acetone and the aldehydes and the sharpest of the methanol. What came after was cut back to proof with distilled water, filtered through charcoal if the man had any, and sold as gin.</p>
+
+  <p>It was not gin. It was ethanol with a story. But the story could be made convincing: glycerin for body and bead, juniper oil and a little coriander for the nose, a drop of caramel for "whiskey," prune juice for "port," a spoon of burnt sugar for "rum," beading oil to make a watered bottle foam like a full one. Some cooks dropped a dead rat into the barrel for tannin and the color of bourbon. Some dropped in tea. Some did not bother.</p>
+
+  <div class="side">
+    <h4>What the government put in it</h4>
+    <p>The federal denaturing formula was a blend of four parts methanol, two and a quarter parts pyridine base, and one half part benzene to every hundred parts of ethyl alcohol. Methanol for the sting and the poison, pyridine for the reek — a smell like burnt rubber and coal gas — and benzene to make the whole thing unmistakable. A man who drank it uncooked got the pyridine headache first and the blindness later.</p>
+  </div>
+
+  <p>The stuff was sold to the public as <em>smoke</em>, or <em>alky</em>, and in the worst pinch people drank things that were never meant to be cooked at all: bay rum strained through a loaf of bread, Florida water, hair tonic, vanilla extract, and — the last resort of the desperate — Sterno, squeezed through a cloth and mixed with water.</p>
+
+  <p>Bathtub gin took its name from the vessel. A tenement flat had no other container big enough to hold thirty gallons of cut spirit, so the tub was it: alcohol, water, glycerin, juniper, stirred with a broom handle, bottled on the kitchen table, sold by the case to a man who sold it to a man who sold it at a bar for a dollar a drink. The bathtub was never used for bathing on a bottling day, which is a fact every tenant complained about and no tenant changed.</p>
+
+  <p>The health bill for this was enormous. At least ten thousand people died of denatured alcohol before repeal. In New York City alone, five hundred and eighty-five died in 1926. The city's chief medical examiner, Charles Norris, went to the newspapers and charged the federal government with "moral responsibility" for the deaths — because the government had ordered the poison into the alcohol and then declined to require that the poison be removable.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Bathtub gin</h3>
+      <span class="src">Cellar formulary, c. 1922 — makes about ten gallons</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Neutral spirit, 190 proof, cooked</span><span>4 gal</span></li>
+        <li><span>Distilled water</span><span>6 gal</span></li>
+        <li><span>Glycerin</span><span>2 oz</span></li>
+        <li><span>Juniper oil</span><span>20 drops</span></li>
+        <li><span>Coriander oil</span><span>5 drops</span></li>
+        <li><span>Orris root, for the nose</span><span>1 tsp</span></li>
+      </ul>
+      <p class="method">Cut the spirit to about 70 proof with the water. Stir in the glycerin and the oils, which must be beaten in hard or they will float. Let it stand two days, agitating when you pass it. Bottle. It will be cloudy; nobody will care; the ice and the lemon will do the rest.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Gin is the only spirit that can be built from nothing but neutral alcohol and flavoring, so it was the only spirit a man with a washtub could actually make. Every other "gin" on the market was the same ethanol with a different set of drops.</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch8">
+  <div class="chapno">CHAPTER VIII</div>
+  <div class="kicker">Evasion: the terrain</div>
+  <h2>The still in the hollow</h2>
+
+  <p>In the country, the evasion was geography. A man with forty acres, a spring, and a stand of oak did not need a permit or a pharmacist. He needed a still, a sack of sugar, and a night without a moon.</p>
+
+  <p>Moonshine was the old American trade, older than the republic, and Prohibition made it a national industry. The logic was pure freight economics: one horse could carry ten times the value in whiskey that it could in corn. Corn is heavy and cheap and spoils. Whiskey is light and dear and keeps. In the southern hills the still was not a crime so much as a crop-processing step.</p>
+
+  <p>The mash was corn, sugar and water in a barrel, with yeast and a bucket of backset — the sour, spent stillage from the last run — to keep the ferment clean and the flavor consistent. Three to five days and the cap of husks fell and the barrel smelled like a bakery with a sour edge. Then the run: pot still, slow fire, the low wines off the first pass, called singlings, poured back in for a second, harder distillation, called the doublings. A thumper keg between the still and the condenser did the work of a second pass in one go, and it was worth its weight in arrests.</p>
+
+  <p>The cuts were done by ear and by bead. Foreshots went to the pigs or the drain. The heart of the run was kept. The tails, full of fusel oil, went back into the next mash. Proof was read by shaking a jar and counting how long the bubbles stood — a bead that held was strong, a bead that broke at once was weak — and by a hydrometer if the man could read one. Then the whole run was cut with branch water to a hundred proof and jugged.</p>
+
+  <div class="side">
+    <h4>How a still was hidden</h4>
+    <p>In a hollow with the smoke screened by hemlock. Under a spring house floor, with the worm in the water. In a barn loft behind hay. The mash barrel sunk in the creek to keep it cool. A string of tin cans on a wire across the path, so a revenuer's footfall rang all the way to the fire. The still ran at night, by lantern, and the fire was smothered before first light.</p>
+  </div>
+
+  <p>The condenser was the weak point. A copper coil in a water trough was right and expensive. An automobile radiator was cheap and available and wrong: the solder joints carried lead, the glycol carried whatever it carried, and a generation of southern drinkers got a slow dose of lead with every jar. A folk test grew up around it — a blue flame meant safe, yellow meant tainted, red meant lead, "red means dead" — and the test was about as reliable as the stills were.</p>
+
+  <p>The names the trade used were half advertising and half apology: white mule, mountain dew, corn likker, panther sweat, bust head, stump hole, sugar shine. The last one mattered most, because sugar shine was the industrial version — sugar, water, yeast and a handful of cracked corn for the look of it, no mashing, no malt, three days from barrel to jug. It was the cheapest whiskey in America and it tasted like it, and it was the base of half of what was sold in the cities as bourbon after a spoon of caramel and a few drops of beading oil.</p>
+
+  <p>The runners who hauled it souped up their cars — reinforced springs, extra leaves, a hopped engine, the back seat out — and after repeal, when the cars were fast and the drivers were bored, they raced them on the beach at Daytona and the dirt at Charlotte. NASCAR is a Prohibition artifact. So is the phrase "stock car," which meant a car that looked stock and wasn't.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Sugar shine</h3>
+      <span class="src">Piedmont still recipe, c. 1928 — a fifty-five gallon barrel</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Water, warm</span><span>50 gal</span></li>
+        <li><span>Sugar</span><span>50 lb</span></li>
+        <li><span>Cracked corn, for flavor and color</span><span>5 lb</span></li>
+        <li><span>Yeast</span><span>1 lb</span></li>
+        <li><span>Backset from the last run</span><span>1 gal</span></li>
+      </ul>
+      <p class="method">Stir the sugar into the warm water until it disappears. Add the corn and the backset. Pitch the yeast when the barrel is blood warm. Cover. Three days, or until the cap falls and the hiss stops. Run it slow, throw the first pint, keep the heart, cut to proof.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>No malt, no mashing, no cooking. Sugar is already fermentable; the corn is only there to make it taste like whiskey instead of rum. A man could turn fifty pounds of sugar into eight gallons of liquor in five days.</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch9">
+  <div class="chapno">CHAPTER IX</div>
+  <div class="kicker">Evasion: the water</div>
+  <h2>Rum Row</h2>
+
+  <p>Everything above was made in America. The other half of the trade was simply not brought in at all — it stopped three miles offshore and waited for a customer.</p>
+
+  <p>The three-mile limit was the territorial sea, and outside it the United States had no writ. So in 1921 a Gloucester schooner captain named Bill McCoy anchored just beyond it off the New Jersey coast with a hold full of Bahamian rum and Scotch, and let the small boats come to him. McCoy had bought the schooner, renamed her <em>Tomoka</em>, mounted a concealed machine gun, and ripped out the fish pens to make room for cases. He did not water his stock and he did not cut it, and the trade's phrase for the genuine article — <em>the real McCoy</em> — is very likely his.</p>
+
+  <p>The line of anchored ships became Rum Row. At its height there were as many as sixty vessels off the New Jersey shore at once, a floating market with banners on the rigging and prices shouted across the water. Some ships ran parties aboard with liquor and women to draw the contact boats. Cases of Scotch were quoted like a commodity. A single run could carry two hundred thousand dollars of cargo, and a captain could clear more in a season than the Commandant of the Coast Guard made in a lifetime — the Commandant's salary was six thousand dollars, a seaman's thirty dollars a week.</p>
+
+  <div class="pull">“The row looked like a yacht club that had gone to sea and forgotten its manners.”<cite>— a Coast Guard officer's report, 1923</cite></div>
+
+  <p>The contact boats were fishermen, watermen, and boys, and later purpose-built speedsters with aircraft engines, armor plate and their own machine guns. They ran without lights, in fog, on dark water, and they made their landfall at any creek mouth, jetty or beach that would take a skiff. When a runner was chased he poured used engine oil on the hot exhaust manifold and made a smoke screen and turned inside it. When he was caught, the boat was confiscated, auctioned, and frequently bought back by the same man at the auction — some hulls were taken three and four times.</p>
+
+  <p>On April 21, 1924, Congress pushed the line out to twelve miles, which put Rum Row beyond the reach of the small boats and handed the trade to bigger, better-found vessels. On November 15, 1923, the cutter <em>Seneca</em> had put a shell across the <em>Tomoka</em>'s bows and taken McCoy, and with him the era of the gentleman smuggler.</p>
+
+  <p>The class logic of Rum Row is the clearest in the whole decade. This was imported goods at import prices, and it went to the top of the market — genuine Scotch, genuine Champagne, genuine Gordon's and Booth's and Haig &amp; Haig. The rich drank the imports because they could afford the fiction that nothing had changed. The poor drank what was made in the cellar because the imports never came near their street.</p>
+</section>
+
+<section class="chapter" id="ch10">
+  <div class="chapno">CHAPTER X</div>
+  <div class="kicker">Evasion: the border</div>
+  <h2>The river</h2>
+
+  <p>Three quarters of all the liquor smuggled into the United States came through one place: the Detroit River, between Windsor, Ontario and Detroit, Michigan. It is a half mile of flat grey water with two countries on the banks and no ocean in between, and it was, for thirteen years, the busiest wet border on earth.</p>
+
+  <p>Canada never had national prohibition in the American sense. The provinces ran their own liquor control systems and the federal government kept the export trade wide open, which meant a man could walk into a government liquor store in Windsor, buy a case at retail, and carry it onto a ferry. The ferries ran all day. At night the case went into a rowboat, a fish tug, or the trunk of a car on the ice.</p>
+
+  <p>The cars were the famous part. A "whiskey six" was a McLaughlin-Buick with the rear springs built up, the back seat pulled, and false panels in the doors and the floor; a good one carried twenty cases and still outran anything the police had. The Detroit mob — the Purple Gang and the outfits around them, working with a flotilla of small boats the papers called the Little Jewish Navy — ran the landing beaches at Sugar Island and Fighting Island, and the loads went into the city by truck before dawn.</p>
+
+  <div class="side">
+    <h4>The winter trade</h4>
+    <p>When the river froze, the boats stopped and the cars went out on the ice. Drivers ran with the windows down and the doors unlatched, because a car that broke through went down in seconds and a man had to be able to get out. There are photographs of Model T's and Buicks lined up nose to tail on the ice at midnight with their lamps on, waiting for a gap.</p>
+  </div>
+
+  <p>The same pattern repeated along the whole northern line — the St. Lawrence, the Niagara, the lakes, the Vermont and Maine woods, the long straight road down from Montreal. And along the southern line too: Havana to Key West, Bimini to Miami, Nassau to Palm Beach. Wherever a border was wet, a boat or a car was waiting, and the price on the far side was double.</p>
+
+  <p>For the Detroit autoworker, the border was a convenience. A bottle of Canadian rye came across for a dollar and a half and was drunk at the kitchen table on Sunday. For the man in Birmingham, Alabama, the same bottle had traveled a thousand miles and cost four times as much, and by the time he opened it there was a good chance it had been cut twice.</p>
+</section>
+
+<section class="chapter" id="ch11">
+  <div class="chapno">CHAPTER XI</div>
+  <div class="kicker">Evasion: the container</div>
+  <h2>Moving the goods</h2>
+
+  <p>Once a bottle was inside the city, the problem changed. It was not the Coast Guard any more, it was a patrolman on the corner, and the solutions got small and strange and, in retrospect, wonderful.</p>
+
+  <p>The classics were the funeral trades. A coffin was a legal object in transit, and a coffin with a false bottom held eight cases. Hearses had the compartment space and the solemnity; a cortege moving slowly through the Holland Tunnel after 1927 was not going to be stopped and asked to open the deceased. Drivers wore black. Some of them carried a real body in the upper coffin so that a suspicious agent could be shown one.</p>
+
+  <p>The rest was a catalogue of ordinary objects made extraordinary. Golf bags, because a bag of clubs is a bag of tubes. Trombone and cello cases. Hollow walking canes. Hollowed-out books. False-bottomed suitcases and sample trunks. A hot-water bottle under a coat, two bottles in a bustle, a flat flask in a garter, a rubber bladder called a camel strapped to the small of the back under a loose overcoat. A baby carriage with a false bottom, which worked twice as well if there was a baby. A lunch pail with a false floor. A spare tire with the inner tube filled and re-inflated. A gas tank with a second compartment welded inside.</p>
+
+  <div class="side">
+    <h4>The porters' network</h4>
+    <p>Pullman porters rode the whole country and were rarely searched. A porter could carry a case from a wet city to a dry one in the crew's own baggage and hand it to a man on the platform who had paid in advance. The network ran on tips, and it worked because nobody in a position to stop it thought a porter's bag was worth opening.</p>
+  </div>
+
+  <p>Children did a great deal of the local delivery. A boy with a satchel of quart bottles could cross a street where a man with a truck would be stopped, and he could run. Grocery boys, shoe-shine boys, the kid from the candy store — every neighborhood had four of them, and they were paid a nickel a trip.</p>
+
+  <p>All of this was a function of the same thing: the search. A Prohibition agent could search a truck. He could not search a hundred pedestrians, and he was not going to make a federal case out of a boy with a satchel. So the trade went granular, and the city filled up with people carrying one bottle each, none of whom knew the name of the man who had made it.</p>
+</section>
+
+<section class="chapter" id="ch12">
+  <div class="chapno">CHAPTER XII</div>
+  <div class="kicker">Evasion: the room</div>
+  <h2>The room behind the door</h2>
+
+  <p>By 1925 New York City had somewhere between thirty thousand and a hundred thousand illegal drinking places. They were called speak-easies — the word was Pittsburgh slang from the 1880s for a saloon without a license, and it stuck — and also blind pigs, blind tigers, beer flats, and holes in the wall.</p>
+
+  <p>The mechanics were standardized because they had to be. A front: a tailor shop, a florist, a soda fountain, a restaurant with a menu of four sandwiches, a "club" with dues and a membership book. A door with a peephole or a sliding grate. A password, changed weekly, passed by word of mouth — <em>who sent you</em>, <em>is it raining</em>, the name of a horse. A doorman with a roll of bills and a memory for faces. Inside, a room with a bar, a piano, and — after the raid money got serious — a floor show.</p>
+
+  <p>The 21 Club on West 52nd had a doorman, a warning system, and a bar that could be made to look like a wall in the time it took to pull a lever. Texas Guinan, a former movie actress, stood at the door of the 300 Club and the El Fey and greeted the room with "Hello, suckers!" and said afterward that she owed everything to Prohibition. The Cotton Club in Harlem put Duke Ellington behind a jungle set and served the white downtown trade; the rent parties up the block served everybody else.</p>
+
+  <p>The cover charge was a dollar or two, which was a day's pay for a factory girl and nothing to a broker. Inside, a bottle of gin that cost the house a dollar and a half went for six, and eleven drinks came out of it. A good room took a thousand dollars on a Saturday. Of that, a cut went to the ward boss, a retainer to the cop on the beat, a monthly envelope to the local federal agent, and a percentage to whichever outfit supplied the liquor. What was left bought the ice, the band, and the lease.</p>
+
+  <div class="peep" id="peep">
+    <div class="hole"></div>
+    <div class="label">Knock three times to be let in</div>
+    <div class="msg">
+      <p><b>The grate slides.</b> A face, then an eye. Behind the doorman a corridor painted the color of a wine stain, a coat rack, a hat-check girl who takes your hat and your dollar and gives you a brass tag. The band is already going and the floor is already full. The air is cigarettes, wet wool and gin that smells faintly of juniper and faintlier of rubber.</p>
+      <p>Nobody asks your name. That is the entire point of the room. You are one more warm body at two dollars a head, and the man behind the bar is already reaching for the shaker, and the shaker is already cold, and the gin in it came out of a bathtub four blocks east and three days ago.</p>
+      <p><b>Welcome.</b></p>
+    </div>
+  </div>
+
+  <p>The class geography inside the door is worth spelling out, because it is where the two economies finally met. There was the beer flat in a Milwaukee basement: five tables, a keg of needle beer, a woman frying fish, twenty-five cents a glass. There was the "athletic club" in a loft downtown: membership card, leather chairs, a bar of imports, and a man named Gus who had been a bartender at the Hoffman House. There was the 21, the Stork, the Casa Blanca, the Central Park Casino — the society rooms, where a table was a favor and the Champagne was real and the band played until four.</p>
+
+  <p>Same law. Same crime. Radically different rooms, and almost nobody moved between them.</p>
+
+  <p>The one thing that did cross the line was women. Prohibition made it respectable for a woman to drink in public, because a speakeasy was not a saloon — it had a hat-check girl and a floor show and no spittoons, and a lady could go with a gentleman and not be taken for a professional. Bars put in "ladies' entrances" and ladies' rooms and menus with salads. By 1929 the sight of a woman with a cocktail in her hand was ordinary. It had been a scandal in 1919. That change, more than anything else in the decade, outlived the law.</p>
+</section>
+
+<section class="chapter" id="ch13">
+  <div class="chapno">CHAPTER XIII</div>
+  <div class="kicker">Evasion: the glass</div>
+  <h2>The shaker as a weapon</h2>
+
+  <p>The cocktail existed before Prohibition. It was a morning drink in the 1890s, taken before breakfast, a slug of rye with bitters and sugar. Prohibition changed what the cocktail was <em>for</em>. It stopped being a way to enjoy good liquor and became a way to survive bad liquor.</p>
+
+  <p>Raw ethanol needs three things to be drinkable: sugar, acid and dilution. Give it all three and the fusel oils and the pyridine recede. Add juice and the whole thing turns into a different beverage. So the drinks of the decade are, almost without exception, sweet, sour, long, cold and full of fruit — the Southside, the Bee's Knees, the Clover Club, the Pink Lady, the Orange Blossom, the Mary Pickford, the Havana Special, the French 75. Contemporaries sneered that they were "pansies." They were, in fact, engineering.</p>
+
+  <p>The other half of the engineering was temperature. Ice kills the taste of alcohol more thoroughly than sugar does. The ice man became an important man. The shaker became a household object, then a wedding present, then a status symbol. A home bar of six bottles and a jigger and a Hawthorne strainer was a middle-class marker by 1928.</p>
+
+  <p>And the drinks traveled. Paris was full of Americans with dollars and a franc that went far, and the bars they drank in — Harry's New York Bar, the Ritz — invented the decade's classics and sent them home in the luggage of tourists. Harry MacElhone published a recipe book in 1922 that went through edition after edition. Frank Meier at the Ritz put honey and lemon in gin and called it a Bee's Knees. In 1923 a Boston newspaper ran a contest to coin a word for a man who ignored the law, a man named Delcevare King won with <em>scofflaw</em>, and within months there was a cocktail of that name being poured in Paris and shipped back to the States on the same steamers that carried the hats.</p>
+
+  <div class="side">
+    <h4>One drink that refused to hide</h4>
+    <p>The Old Fashioned was the purist's protest — whiskey, sugar, bitters, ice, no juice, no soda, nowhere to hide. If a bar could make a decent Old Fashioned, the whiskey was real. If it could not, you knew what you had bought. Men ordered them to test a new room, and the bartender who could not build one lost the trade.</p>
+  </div>
+
+  <p>What follows are the recipes as they were written at the time, with the proportions restored and the reasons attached. They are good drinks. That is the uncomfortable part: the camouflage worked so well that the disguise outlived the thing it was disguising, and we still drink them with clean gin and call it a classic.</p>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Bee's Knees</h3>
+      <span class="src">Frank Meier, Ritz Bar, Paris, c. 1921</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Gin</span><span>2 oz</span></li>
+        <li><span>Lemon juice</span><span>¾ oz</span></li>
+        <li><span>Honey syrup, 2:1</span><span>½ oz</span></li>
+      </ul>
+      <p class="method">Shake hard with ice and strain into a coupe. No garnish. The honey must be cut with water or it will sink and stay there.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Honey is the strongest mask in the book — thick, sweet, and it coats the tongue so the burn arrives late. Three ingredients, all legal to possess, none of them evidence of anything but breakfast.</div>
+  </div>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>French 75</h3>
+      <span class="src">Harry's New York Bar, Paris, c. 1915 — named for the field gun</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Gin</span><span>1 oz</span></li>
+        <li><span>Lemon juice</span><span>½ oz</span></li>
+        <li><span>Powdered sugar</span><span>1 tsp</span></li>
+        <li><span>Champagne, cold</span><span>3 oz</span></li>
+      </ul>
+      <p class="method">Shake the first three with ice and strain into a flute or a tall glass. Fill with Champagne. Drink before the bubbles go.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>It hid gin inside Champagne. In a room where the Champagne was real and the gin was not, this was the only way to have both — and the only way to sell a bottle of cut spirit at Champagne prices.</div>
+  </div>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Scofflaw</h3>
+      <span class="src">Harry's New York Bar, Paris, 1923 — named for the contest winner</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Rye whiskey</span><span>1½ oz</span></li>
+        <li><span>Dry vermouth</span><span>1 oz</span></li>
+        <li><span>Lemon juice</span><span>½ oz</span></li>
+        <li><span>Grenadine</span><span>½ oz</span></li>
+        <li><span>Orange bitters</span><span>1 dash</span></li>
+      </ul>
+      <p class="method">Shake with ice, strain into a coupe, lemon twist.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Grenadine is the bluntest instrument in the bartender's kit, and it will cover a rye that has been cut with water, caramel and hope. The drink was a joke about the law that tasted good enough to keep.</div>
+  </div>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Mary Pickford</h3>
+      <span class="src">Havana, c. 1921 — for the actress, who drank them there</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>White rum</span><span>1½ oz</span></li>
+        <li><span>Pineapple juice</span><span>1½ oz</span></li>
+        <li><span>Grenadine</span><span>1 tsp</span></li>
+        <li><span>Maraschino</span><span>1 tsp</span></li>
+      </ul>
+      <p class="method">Shake with plenty of ice and strain into a coupe. A wedge of pineapple, if the house is showing off.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Pineapple juice is so assertive that it will carry almost any rum, including a Cuban white so young it has never seen a barrel. It also made a legal, sunny, foreign drink out of an illegal one — the whole point of Havana.</div>
+  </div>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Southside</h3>
+      <span class="src">Long Island, pre-war — the decade's most-ordered gin drink</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Gin</span><span>2 oz</span></li>
+        <li><span>Lime juice</span><span>¾ oz</span></li>
+        <li><span>Simple syrup</span><span>½ oz</span></li>
+        <li><span>Mint</span><span>5 leaves</span></li>
+      </ul>
+      <p class="method">Shake everything hard, strain into a coupe, and float one bruised leaf on top. Some houses shook the mint and left it in; the better ones strained it out.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>Mint and lime over sugar is the oldest trick in the world for making something cold and green taste like a decision rather than an accident. It is also the fastest way to move a case of bad gin.</div>
+  </div>
+
+  <div class="recipe">
+    <div class="recipe-head">
+      <h3>Needle beer, house method</h3>
+      <span class="src">Workingmen's bar, Milwaukee, c. 1926</span>
+    </div>
+    <div class="recipe-body">
+      <ul>
+        <li><span>Near beer, cold, in the glass</span><span>12 oz</span></li>
+        <li><span>Neutral alcohol, 100 proof</span><span>1 oz</span></li>
+        <li><span>Malt extract, a bar spoon</span><span>1</span></li>
+      </ul>
+      <p class="method">Shoot the alcohol in under the foam with a needle, or pour it in first and pour the near beer down the side of the glass. Stir the malt in if the house is careful. Do not stir the foam.</p>
+    </div>
+    <div class="why"><b>Why it worked</b>The malt covered the alcohol, the foam covered the pour, and the glass cost twenty cents. It is the single most-drunk evasion on this page and it has almost no literature, because nobody thought it was worth writing down.</div>
+  </div>
+</section>
+
+<section class="chapter" id="ch14">
+  <div class="chapno">CHAPTER XIV</div>
+  <div class="kicker">Evasion: the map</div>
+  <h2>The escape routes</h2>
+
+  <p>If you had money, you did not have to evade anything. You left.</p>
+
+  <p>The booze cruise ran out of New York and Miami and Los Angeles on a schedule. The steamer <em>Munargo</em> carried excursionists from a New York pier to Nassau and back, and the law ended at the three-mile line: the bar opened the moment the ship crossed it and stayed open until the ship crossed back. Passengers drank on deck in deck chairs with the sun on their knees. Nobody had to know a password. Nobody had to be searched. It was, in every respect, a bar with an ocean around it.</p>
+
+  <p>Miami to Bimini was fifty miles and a day out. Havana was a weekend, and Havana had Sloppy Joe's and the Bacardi building and a whole city organized around the thirst of a rich neighbor. The Bacardi cocktail — rum, lime, grenadine — was invented for the trade and named for the house. Montreal was a train ride from New York, and the liquor stores there were open and the nightclubs were loud, and the Mount Royal Hotel did a business that kept it open through the Depression.</p>
+
+  <p>And Paris was the long version. Americans with dollars went to a city where a bottle of wine cost less than a cup of coffee at home, and they sat in the cafés and wrote novels and drank, and the bars invented drinks for them and named them after themselves. The Lost Generation was, among other things, a market segment. They came home with recipes, and the recipes were better than the liquor they had left behind, and that is how the Bee's Knees and the French 75 got to New York — in a suitcase, as a souvenir of the time somebody else's government let them drink.</p>
+
+  <div class="side">
+    <h4>The arithmetic of a crossing</h4>
+    <p>A round trip to Nassau ran forty to sixty dollars — a week's wages for a clerk, a nothing for a broker. Havana for a weekend was cheaper than a month of speakeasy cover charges. The law was a tax on the poor by geography: the rich could step over it, and the poor had to drink around it.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch15">
+  <div class="chapno">CHAPTER XV</div>
+  <div class="kicker">The cost</div>
+  <h2>The bill</h2>
+
+  <p>Somebody paid for all of it. Not in cover charges. In funerals.</p>
+
+  <p>The denaturing formula killed people slowly and then in batches. Methanol metabolizes to formaldehyde and then to formic acid, and it takes the optic nerve first: the classic sequence was a headache, a bad stomach, blurred vision, then a room that got smaller and darker and stayed that way. A man who drank a pint of uncooked industrial alcohol could be blind by morning and dead by the second night. Ten thousand people died of it before repeal. In New York in 1926 the medical examiner counted five hundred and eighty-five.</p>
+
+  <p>Then there was the poisoning that had nothing to do with liquor at all. In February 1930, in Oklahoma and then across the South and Midwest, people who had been drinking Jamaica ginger extract — a cheap, legal, eighty-to-ninety-percent-alcohol "medicine" sold in two-ounce bottles and known as jake — began to lose the use of their feet. The ginger had been cut with a plasticizer, tri-ortho-cresyl phosphate, by a supplier trying to stretch the glycerin. It attacked the peripheral nerves. Tens of thousands were paralyzed, most of them permanently, and the walk they were left with — toes up, feet slapping, knees high — was named the jake walk and imitated by vaudeville dancers for a decade.</p>
+
+  <div class="pull">“The jake walk was funny on the stage and it was not funny in the kitchen.”<cite>— a common line in the Oklahoma papers, 1931</cite></div>
+
+  <p>The federal response to the deaths was to denature harder — more methanol, more pyridine — to keep bootleggers from diverting industrial stock, which made the diverted stock more poisonous, which killed more people. The logic was circular and it held for thirteen years.</p>
+
+  <p>By 1931 the Wickersham Commission had documented the corruption, the payoffs, the dry agents on the take, the impossibility of enforcement in the cities. The Depression finished the argument. Alcohol had been supplying about fourteen percent of all government tax revenue before 1920; by 1933 the government needed every point of it back. On April 7, 1933, 3.2 percent beer went on sale and the breweries opened their gates to lines around the block. On December 5, 1933, Utah became the thirty-sixth state to ratify the Twenty-first Amendment, and it was over.</p>
+
+  <h3>What it cost, in a table</h3>
+  <p>Prices are period figures, converted at roughly eighteen times for a modern equivalent. The right-hand columns are the point.</p>
+
+  <table>
+    <caption>Prices from the trade and from the law, 1919–1933. Modern equivalents are approximate and use a broad consumer price multiplier.</caption>
+    <thead>
+      <tr><th>Item</th><th class="num">1919</th><th class="num">Speakeasy, c. 1926</th><th class="num">Today's money</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Shot of rye, saloon</td><td class="num">10–15¢</td><td class="num">50–75¢</td><td class="num">$9–14</td></tr>
+      <tr><td>Schooner of beer</td><td class="num">5¢</td><td class="num">—</td><td class="num">—</td></tr>
+      <tr class="hi"><td>Near beer, spiked, per glass</td><td class="num">—</td><td class="num">20¢</td><td class="num">$3.60</td></tr>
+      <tr><td>Quart of bathtub gin</td><td class="num">—</td><td class="num">$1.50–2</td><td class="num">$27–36</td></tr>
+      <tr><td>Bottle of gin, on the table</td><td class="num">—</td><td class="num">$4–5</td><td class="num">$72–90</td></tr>
+      <tr><td>Case of Scotch, at the dock</td><td class="num">—</td><td class="num">$100–120</td><td class="num">$1,800–2,160</td></tr>
+      <tr><td>Champagne, per bottle</td><td class="num">$3–4</td><td class="num">$25–30</td><td class="num">$450–540</td></tr>
+      <tr class="hi"><td>Medicinal pint, plus doctor's visit</td><td class="num">—</td><td class="num">$8–11</td><td class="num">$145–200</td></tr>
+      <tr><td>Grape brick, makes a gallon</td><td class="num">—</td><td class="num">30¢</td><td class="num">$5.40</td></tr>
+      <tr><td>Malt syrup, one pound</td><td class="num">—</td><td class="num">25¢</td><td class="num">$4.50</td></tr>
+      <tr><td>Gallon of shine, at the still</td><td class="num">—</td><td class="num">$2–4</td><td class="num">$36–72</td></tr>
+      <tr><td>Cover charge, good room</td><td class="num">—</td><td class="num">$1–2</td><td class="num">$18–36</td></tr>
+      <tr><td>Fine for a doctor selling blank scripts</td><td class="num">—</td><td class="num">$50</td><td class="num">$900</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter" id="ch16">
+  <div class="chapno">CHAPTER XVI</div>
+  <div class="kicker">The hangover</div>
+  <h2>What was left</h2>
+
+  <p>Repeal did not restore 1919. The saloon did not come back; the bar did, with a hat-check girl and a shaker and a woman on the next stool. The corner tavern came back as a roadhouse with a neon sign. The brewery came back with a near-beer plant still bolted to the wall.</p>
+
+  <p>What survived, and what is still with us, is the toolkit. The home bar. The cocktail as a domestic accomplishment. Ice as an ingredient rather than a luxury. The idea that a drink should be cold, sour, sweet and long. The phrase <em>speakeasy</em> as a design brief — the unmarked door, the peephole, the password, now with a reservation system. The six-dollar cocktail that costs sixteen. The grape brick became the home winemaking kit; the malt tin became the brew shop; the alky cooker became the craft still.</p>
+
+  <p>And the two-tier market never closed. There is still a legal, papered, expensive tier for people with money and a cheap, unpapered, occasionally poisonous tier for people without it — moonshine in a Mason jar at a crossroads, mezcal with a worm and a story, a bottle with no tax stamp. The mechanics changed. The shape did not.</p>
+
+  <p>The drinkers of 1926 understood the deal they were in better than we do. They knew the whiskey might be cut and the gin might be cooked and the man behind the bar might have made it in his tub. They drank anyway, in a room they had to knock to enter, and paid two dollars for the privilege of the knock. The knock was the point. Thirteen years of a law nobody could keep taught the country that the drinking was going to happen regardless, and that the only real question was who got to sell it and at what price.</p>
+
+  <hr class="orn">
+
+  <h3>Slang of the trade</h3>
+  <div class="gloss">
+    <div><b>Alky</b>Denatured industrial alcohol, usually cut and cooked before sale.</div>
+    <div><b>Bathtub gin</b>Compound gin made from neutral spirit and flavoring, named for the vessel.</div>
+    <div><b>Beer flat</b>A cheap residential speakeasy, usually one room and a keg.</div>
+    <div><b>Blind pig / blind tiger</b>An illegal bar; originally a place that charged admission to see an animal and gave the drink free.</div>
+    <div><b>Bust head</b>Cheap, harsh moonshine.</div>
+    <div><b>Camel</b>A rubber bladder worn under clothing to carry liquor.</div>
+    <div><b>Clip joint</b>A room that overcharged and short-poured, often with a hostess on the take.</div>
+    <div><b>Cook</b>To redistill denatured alcohol to make it drinkable.</div>
+    <div><b>Jake</b>Jamaica ginger extract, drunk as a cheap high.</div>
+    <div><b>Needle beer</b>Near beer dosed with alcohol through a hypodermic needle.</div>
+    <div><b>Real McCoy</b>Uncut, genuine liquor; from the rum-runner Bill McCoy.</div>
+    <div><b>Rum row</b>The line of ships anchored outside the limit, selling to contact boats.</div>
+    <div><b>Scofflaw</b>One who drinks in defiance of the law; coined in a 1923 contest.</div>
+    <div><b>Shine / white mule / mountain dew</b>Untaxed corn whiskey.</div>
+    <div><b>Smoke</b>Denatured alcohol, from the pyridine stink.</div>
+    <div><b>Speakeasy</b>An unlicensed bar; from "speak easy" — quietly — inside it.</div>
+    <div><b>Whiskey six</b>A car built for hauling, usually a McLaughlin-Buick, with reinforced springs.</div>
+  </div>
+
+  <h3>A short chronology</h3>
+  <div class="timeline">
+    <div class="tl"><b>January 16, 1919</b><span>Eighteenth Amendment ratified. Nebraska is the thirty-sixth state.</span></div>
+    <div class="tl"><b>October 28, 1919</b><span>Volstead Act passed over President Wilson's veto. Intoxicating defined at 0.5 percent.</span></div>
+    <div class="tl"><b>January 17, 1920</b><span>Prohibition takes effect at midnight. The saloons close.</span></div>
+    <div class="tl"><b>1920</b><span>Prescription blanks, sacramental permits, grape bricks, malt tins, and the first Rum Row all appear within months.</span></div>
+    <div class="tl"><b>1921</b><span>Bill McCoy anchors the <em>Tomoka</em> off New Jersey. The phrase "the real McCoy" enters the language.</span></div>
+    <div class="tl"><b>1922</b><span>Harry MacElhone publishes the ABC of Mixing Cocktails in Paris. The Bee's Knees and French 75 travel home in tourists' luggage.</span></div>
+    <div class="tl"><b>1923</b><span>"Scofflaw" wins a coinage contest. The <em>Seneca</em> takes McCoy. The twelve-mile limit goes into effect the next spring.</span></div>
+    <div class="tl"><b>February 1930</b><span>Jamaica ginger paralysis begins in Oklahoma. Tens of thousands crippled.</span></div>
+    <div class="tl"><b>1931</b><span>The Wickersham Commission documents the failure of enforcement. The prescription-blank scandal breaks.</span></div>
+    <div class="tl"><b>April 7, 1933</b><span>3.2 percent beer legal. Breweries reopen within the week.</span></div>
+    <div class="tl"><b>December 5, 1933</b><span>Twenty-first Amendment ratified. Prohibition ends.</span></div>
+  </div>
+
+  <h3>Sources and further reading</h3>
+  <ul class="sources">
+    <li>Prohibition in the United States — overview, enforcement, loopholes, prices, mortality. <a href="https://en.wikipedia.org/wiki/Prohibition_in_the_United_States">en.wikipedia.org</a></li>
+    <li>Rum-running — the three- and twelve-mile limits, McCoy, contact boats, Rum Row economics. <a href="https://en.wikipedia.org/wiki/Rum-running">en.wikipedia.org</a></li>
+    <li>Moonshine — mash, still design, cuts, proofing, revenuers, the racing lineage. <a href="https://en.wikipedia.org/wiki/Moonshine">en.wikipedia.org</a></li>
+    <li>Speakeasy — etymology, blind pigs, the 21 Club, Texas Guinan, cover charges. <a href="https://en.wikipedia.org/wiki/Speakeasy">en.wikipedia.org</a></li>
+    <li>Harry MacElhone, <em>ABC of Mixing Cocktails</em> (Paris: 1922). The decade's most reprinted bar book.</li>
+    <li>Hugo Ensslin, <em>Recipes for Mixed Drinks</em> (New York: 1916). The last great American bar book before the law.</li>
+    <li>Charles Norris, annual reports of the Office of the Chief Medical Examiner, New York City, 1920–1928.</li>
+    <li>Wickersham Commission, <em>Enforcement of the Prohibition Laws of the United States</em> (1931).</li>
+    <li>Daniel Okrent, <em>Last Call: The Rise and Fall of Prohibition</em> (2010).</li>
+    <li>Karen Blumenthal, <em>Bootleg: Murder, Moonshine, and the Lawless Years of Prohibition</em> (2011).</li>
+  </ul>
+</div>
+
+<div class="foot">
+  <span>The Thirsty Years · a field guide to the wet underground</span>
+  <span>Set in Bodoni Moda, Spectral and Special Elite</span>
+</div>
+</div>
+
+<script>
+(function(){
+  var p = document.getElementById('peep');
+  if (p) p.addEventListener('click', function(){ p.classList.toggle('open'); });
+
+  var b = document.getElementById('dl');
+  if (b) b.addEventListener('click', function(){
+    var clone = document.querySelector('.paper').cloneNode(true);
+    var btn = clone.querySelector('#dl'); if (btn) btn.remove();
+    var hole = clone.querySelector('#peep'); if (hole) hole.classList.add('open');
+    var css = document.querySelector('style').outerHTML;
+    var html = '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>The Thirsty Years</title>\n' + css + '\n</head>\n<body>\n' + clone.outerHTML + '\n</body>\n</html>';
+    var blob = new Blob([html], {type:'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = 'the-thirsty-years.html';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+  });
+})();
+</script>
+</body>
+</html>
